@@ -7,7 +7,7 @@ typeof null // "object"
 "5" + 1 // "51"
 
 //3.
-"5" - 1 // 4
+"5" - 1; // 4
 
 //4.
 [] == false // true
@@ -17,7 +17,7 @@ null == undefined // true
 null === undefined // false
 
 //6.
-NaN === NaN // false
+NaN === NaN; // false
 
 //7.
 [1, 2] === [1, 2] // false
