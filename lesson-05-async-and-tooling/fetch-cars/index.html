@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carforce</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Carforce</h1>
+  </header>
+
+  <main>
+    <form class="filter" aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Make Filter</h2>
+      <label for="make">Make</label>
+      <select id="make" name="make">
+        <option value="">Any make</option>
+        <option>Toyota</option>
+        <option>Honda</option>
+        <option>Suzuki</option>
+      </select>
+      <button type="submit">Find</button>
+    </form>
+
+    <section aria-labelledby="results-heading">
+      <h2 id="results-heading">Availabel Cars</h2>
+
+      <p class="status" role="status"></p>
+      <ul class="cards"></ul>
+      <div class="sentinel"></div>
+    </section>
+  </main>
+</body>
+</html>

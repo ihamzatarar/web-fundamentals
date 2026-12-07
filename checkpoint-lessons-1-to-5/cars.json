@@ -1,0 +1,14 @@
+[
+  { "id": 1, "make": "Toyota", "model": "Corolla", "year": 2021, "price": 5800000 },
+  { "id": 2, "make": "Honda", "model": "Civic", "year": 2022, "price": 8200000 },
+  { "id": 3, "make": "Suzuki", "model": "Alto", "year": 2023, "price": 2900000 },
+  { "id": 4, "make": "Toyota", "model": "Yaris", "year": 2020, "price": 4100000 },
+  { "id": 5, "make": "Honda", "model": "City", "year": 2019, "price": 3700000 },
+  { "id": 6, "make": "Kia", "model": "Sportage", "year": 2023, "price": 9500000 },
+  { "id": 7, "make": "Suzuki", "model": "Cultus", "year": 2021, "price": 3300000 },
+  { "id": 8, "make": "Toyota", "model": "Fortuner", "year": 2022, "price": 15500000 },
+  { "id": 9, "make": "Hyundai", "model": "Tucson", "year": 2022, "price": 9900000 },
+  { "id": 10, "make": "Kia", "model": "Picanto", "year": 2020, "price": 2600000 },
+  { "id": 11, "make": "Honda", "model": "BR-V", "year": 2021, "price": 5400000 },
+  { "id": 12, "make": "Suzuki", "model": "Swift", "year": 2022, "price": 4300000 }
+]

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Freeze</title>
+</head>
+<body>
+  <button id="freeze">Freeze</button>
+  <button id="chunk">Chunked</button>
+  <p id="message">Idle</p>
+  <input placeholder="Type here while it runs">
+
+  <script>
+    const message = document.querySelector("#message")
+
+    function work(ms) {
+      const end = Date.now() + ms
+      while (Date.now() < end) {}
+    }
+
+    document.querySelector("#freeze").addEventListener("click", () => {
+      message.textContent = "Working…"
+      work(3000)
+      message.textContent = "Done"
+    })
+
+    document.querySelector("#chunk").addEventListener("click", async () => {
+      for (let piece = 1; piece <= 30; piece++) {
+        work(100)
+        message.textContent = `Working… ${piece} of 30`
+        await new Promise(resolve => setTimeout(resolve, 0))
+      }
+      message.textContent = "Done"
+    })
+  </script>
+</body>
+</html>
